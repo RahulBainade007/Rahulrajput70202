@@ -6,6 +6,21 @@ I'm a **Full Stack Java Developer** focused on building **scalable, secure, and 
 
 I enjoy working on backend architecture, REST APIs, authentication, databases, and AI-powered applications. Currently, I'm deepening my skills in **Spring Boot, Spring Security, Spring AI, Hibernate/JPA, PostgreSQL, system design, AWS, and Docker**.
 
+
+2. Open-Source Contribution — jvm-mcp
+
+Contributed to a Java-based JVM monitoring project.
+
+Fixed virtual-thread state extraction in VirtualThreadDumpReader.
+
+Replaced a hardcoded state with the actual state from HotSpot thread dump JSON.
+
+Added state fallback handling and test coverage.
+
+Pull Request #298 was reviewed, approved, and merged.
+
+View Merged Pull Request #298
+
 ### 🚀 What I Build
 
 * ☕ **Java & Spring Boot** backend applications

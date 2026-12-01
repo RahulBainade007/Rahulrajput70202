@@ -7,7 +7,7 @@ I'm a **Full Stack Java Developer** focused on building **scalable, secure, and 
 I enjoy working on backend architecture, REST APIs, authentication, databases, and AI-powered applications. Currently, I'm deepening my skills in **Spring Boot, Spring Security, Spring AI, Hibernate/JPA, PostgreSQL, system design, AWS, and Docker**.
 
 
-2. Open-Source Contribution — jvm-mcp
+**💻 Open-Source Contribution — jvm-mcp**
 
 Contributed to a Java-based JVM monitoring project.
 
